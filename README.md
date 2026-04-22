@@ -18,11 +18,22 @@ A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that revie
 
 ## Install
 
-```
-claude install-skill benedom/drachenlord-review
+Klon den Skill direkt in dein Claude-Skills-Verzeichnis:
+
+```bash
+git clone https://github.com/benedom/drachenlord.git /tmp/drachenlord
+mkdir -p ~/.claude/skills
+cp -r /tmp/drachenlord/drachenlord-review ~/.claude/skills/
 ```
 
-Des war's. Fertig. Etzala.
+Oder projektlokal (nur für des aktuelle Repo):
+
+```bash
+mkdir -p .claude/skills
+cp -r /tmp/drachenlord/drachenlord-review .claude/skills/
+```
+
+Danach Claude Code neu starten. Des war's. Fertig. Etzala.
 
 ## Usage
 
